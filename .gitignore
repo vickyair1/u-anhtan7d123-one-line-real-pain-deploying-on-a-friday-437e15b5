@@ -1,0 +1,13 @@
+kit/
+kit.tar.gz
+transcripts.tar.gz
+*.log
+*.err
+status-0815.json
+rounds-0815.json
+TOURNAMENT-0815.md
+SUBMIT-PREP.md
+muse-usage.jsonl
+check-0815.json
+bundle-0815.log
+entry.txt
